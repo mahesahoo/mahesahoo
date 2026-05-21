@@ -54,11 +54,6 @@ human optimization
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mahesahoo&show_icons=true&hide_border=true&bg_color=0c0c0c&title_color=c8b89e&text_color=999999&icon_color=c8b89e&ring_color=c8b89e" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahesahoo&layout=compact&hide_border=true&bg_color=0c0c0c&title_color=c8b89e&text_color=999999" height="160" />
-
-<br/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahesahoo&hide_border=true&background=0c0c0c&ring=c8b89e&fire=c8b89e&currStreakLabel=c8b89e&sideLabels=999999&currStreakNum=ededed&sideNums=ededed&dates=5a5a5a" height="160" />
 
 <br/><br/>
