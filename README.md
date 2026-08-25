@@ -54,8 +54,6 @@ human optimization
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mahesahoo&hide_border=true&background=0c0c0c&ring=c8b89e&fire=c8b89e&currStreakLabel=c8b89e&sideLabels=999999&currStreakNum=ededed&sideNums=ededed&dates=5a5a5a" height="160" />
-
 <br/><br/>
 
 *Think from first principles, then build deliberately.*
