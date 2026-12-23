@@ -1,61 +1,16 @@
-<div align="center">
-
 ### Hey, I'm Mahesh.
 
-I build agentic systems at the intersection of **AI engineering** and **human potential**.
+I build LLM and retrieval apps. Final-year CSE at ITER, alongside a BS in Data Science at IIT Madras.
 
-</div>
+#### Projects
 
----
+- **[GATEwise](https://github.com/mahesahoo/gatewise)**: ask a GATE DA question in plain English, get real past-year questions back with the official answer. 155 questions, no LLM. The right one is in the top 3 for 8 of 10 test queries.
+- **[AI Project Mentor](https://github.com/mahesahoo/ai_projectmentor)**: 9 agents turn a rough project idea into a full plan, then mentor the student through building it. FastAPI and Gemini. Built with [Priyadarsini Manisha](https://github.com/priyadarsinimanisha).
+- **[TDS Data Analyst Agent](https://github.com/mahesahoo/tds-data-analyst-agent)**: an API that answers questions about your data in plain English, with charts.
+- **[Pengu](https://mahesahoo.com/pengu-habits/)**: a habit tracker that works offline and keeps everything on your device.
 
-#### What I work on
+#### Stack
 
-<table>
-<tr>
-<td width="33%" align="center">
+Python · FastAPI · SQLAlchemy · FAISS · scikit-learn · TensorFlow · JavaScript · Kotlin · Git · Linux
 
-**AI Engineering**
-
-agentic systems, NLP,
-retrieval-augmented generation
-
-</td>
-<td width="33%" align="center">
-
-**Neuroscience & Psychology**
-
-understanding how minds work,
-biological and artificial
-
-</td>
-<td width="33%" align="center">
-
-**System Design**
-
-frameworks for deliberate
-human optimization
-
-</td>
-</tr>
-</table>
-
-#### Tech I use
-
-![Python](https://img.shields.io/badge/Python-1a1a1a?style=flat-square&logo=python&logoColor=c8b89e)
-![Kotlin](https://img.shields.io/badge/Kotlin-1a1a1a?style=flat-square&logo=kotlin&logoColor=c8b89e)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1a1a?style=flat-square&logo=javascript&logoColor=c8b89e)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-1a1a1a?style=flat-square&logo=tensorflow&logoColor=c8b89e)
-![React](https://img.shields.io/badge/React-1a1a1a?style=flat-square&logo=react&logoColor=c8b89e)
-![Docker](https://img.shields.io/badge/Docker-1a1a1a?style=flat-square&logo=docker&logoColor=c8b89e)
-![Git](https://img.shields.io/badge/Git-1a1a1a?style=flat-square&logo=git&logoColor=c8b89e)
-![Linux](https://img.shields.io/badge/Linux-1a1a1a?style=flat-square&logo=linux&logoColor=c8b89e)
-
----
-
-<div align="center">
-
-<br/><br/>
-
-*Think from first principles, then build deliberately.*
-
-</div>
+[mahesahoo.com](https://mahesahoo.com) · [LinkedIn](https://www.linkedin.com/in/mahesahoo) · [mahesh@mahesahoo.com](mailto:mahesh@mahesahoo.com)
